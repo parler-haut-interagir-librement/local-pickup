@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=76d4506353db992e8baa9db95b5cca6f23896f5a1634e0393477a0288ca06cbf -->
+<!-- phil-dev source-sha256=e1ae096a79d610fcdf8c762dde2da920d856ac791cdc5897f4bbf06b292531f0 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,12 @@
 Tous les changements notables de `phil/local-pickup` sont consignés dans ce fichier.
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.1.3-alpha - 2026-12-16
+
+### Sécurité
+
+- Exige `phil/qr-code` 0.1.3-alpha, sa dernière version de sécurité ; les versions antérieures ne sont plus acceptées.
 
 ## 0.1.2-alpha - 2026-12-11
 
