@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=e1ae096a79d610fcdf8c762dde2da920d856ac791cdc5897f4bbf06b292531f0 -->
+<!-- phil-dev source-sha256=95ad209bc58aae48fdd68604e81dea212c62d9ecf71d5738684e1c10ae26a528 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,13 @@
 Tous les changements notables de `phil/local-pickup` sont consignés dans ce fichier.
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.1.4-alpha - 2026-12-26
+
+### Sécurité
+
+- Refuse `phil/notifications-bundle` avant la 0.8.0-alpha, sa dernière version de sécurité, quand il est installé ; les
+  versions antérieures ne sont plus acceptées.
 
 ## 0.1.3-alpha - 2026-12-16
 

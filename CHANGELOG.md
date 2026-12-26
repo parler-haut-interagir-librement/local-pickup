@@ -6,6 +6,13 @@ All notable changes to `phil/local-pickup` will be documented in this file.
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
 
+## 0.1.4-alpha - 2026-12-26
+
+### Security
+
+- Refuses `phil/notifications-bundle` before 0.8.0-alpha, its latest security release, when installed; earlier versions
+  are no longer accepted.
+
 ## 0.1.3-alpha - 2026-12-16
 
 ### Security
