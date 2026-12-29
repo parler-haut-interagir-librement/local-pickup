@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=95ad209bc58aae48fdd68604e81dea212c62d9ecf71d5738684e1c10ae26a528 -->
+<!-- phil-dev source-sha256=0921698f53dc3887247e909b1fe952614dcf2a86818b6cc175da88d9eb5fab24 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,23 @@
 Tous les changements notables de `phil/local-pickup` sont consignés dans ce fichier.
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.1.5-alpha - 2026-12-29
+
+### Sécurité
+
+- Refuse `phil/commerce-pos-bundle` avant la 0.6 : sur MySQL et MariaDB, le NIP de `Ann` ouvrait la caisse à `ann`.
+  Exécutez sa migration sur MySQL et MariaDB.
+- Refuse `phil/commerce-logistics-bundle` avant la 0.7 : sur MySQL et MariaDB, les réservations et les envois de la
+  commande `A-1` étaient pris pour ceux de `a-1`. Exécutez sa migration sur MySQL et MariaDB.
+- Refuse `phil/notifications-bundle` avant la 0.9.0-alpha, sa dernière version de sécurité, quand il est installé ;
+  les versions antérieures ne sont plus acceptées.
+
+### Corrigé
+
+- `PickupPersonalData::export()` donne tout ce qui est gardé du client : le service, les heures de la commande, de sa
+  préparation, de la fin de sa garde et de sa fin, l'heure et la source du signal d'arrivée, et, pour une remise, son
+  point et la personne qu'il avait désignée.
 
 ## 0.1.4-alpha - 2026-12-26
 

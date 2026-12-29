@@ -6,6 +6,23 @@ All notable changes to `phil/local-pickup` will be documented in this file.
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
 
+## 0.1.5-alpha - 2026-12-29
+
+### Security
+
+- Refuses `phil/commerce-pos-bundle` before 0.6: on MySQL and MariaDB, the PIN of `Ann` opened the register for `ann`.
+  Run its migration on MySQL and MariaDB.
+- Refuses `phil/commerce-logistics-bundle` before 0.7: on MySQL and MariaDB, the reservations and shipments of the
+  order `A-1` were taken for those of `a-1`. Run its migration on MySQL and MariaDB.
+- Refuses `phil/notifications-bundle` before 0.9.0-alpha, its latest security release, when installed; earlier
+  versions are no longer accepted.
+
+### Fixed
+
+- `PickupPersonalData::export()` gives all that is kept of the customer: the service, when the order was placed, ready,
+  held until and ended, when and how their arrival was signalled, and, for a hand-over, its point and the person they
+  had designated.
+
 ## 0.1.4-alpha - 2026-12-26
 
 ### Security
